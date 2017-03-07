@@ -24,7 +24,7 @@
 * Went through the methods implemented in ns-2.
 </pre> 
 
-### 7 Mar - 10 Mar 2017 : Header file for REM in ns-3
+### 7 - 10 Mar 2017 : Header file for REM in ns-3
 <pre>
 * Discussion with mentor on getting started with ns-3 for implementation of AQMs.
 * Created a header file in ns-3 for REM taking RED and PIE as references.
