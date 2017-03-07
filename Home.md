@@ -18,8 +18,14 @@
 * Identified the differences and similarities between the two AQMs.  
 </pre>
 
-### 28 Feb - 8 Mar 2017 : Understanding the ns-2 code of REM
+### 28 Feb - 6 Mar 2017 : Understanding the ns-2 code of REM
 <pre>
 * Made a note of the different parameters used with their initial values.
 * Went through the methods implemented in ns-2.
 </pre> 
+
+### 7 Mar - 10 Mar 2017 : Header file for REM in ns-3
+<pre>
+* Discussion with mentor on getting started with ns-3 for implementation of AQMs.
+* Created a header file in ns-3 for REM taking RED and PIE as references.
+</pre>
