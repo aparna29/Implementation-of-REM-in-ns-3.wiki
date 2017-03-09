@@ -1,4 +1,4 @@
-### This is a wiki for Assignment #GP4 in CO365
+# This is a wiki for Assignment #GP4 in CO365
 ## Weekly Progress
 
 ### 23 - 27 Feb 2017 : Theoretical analysis of REM and RED
