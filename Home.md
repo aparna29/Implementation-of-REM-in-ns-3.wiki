@@ -1,7 +1,7 @@
 # This is a wiki for Assignment #GP4 in CO365
 ## Weekly Progress
 
-### 23 - 27 Feb 2017 : Theoretical analysis of REM and RED
+### 20 - 27 Feb 2017 : Theoretical analysis of REM and RED
 <pre>
 * Selection of project topic and discussion with the mentor about the project plan. 
 * Thorough reading of the paper: "REM: Active Queue Management (http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=923940)". 
