@@ -20,3 +20,13 @@
 * Discussion with mentor on getting started with ns-3 for implementation of AQMs.
 * Created a header file in ns-3 for REM taking RED and PIE as references.
 </pre>
+
+### Week 4 : cc file for REM in ns-3
+<pre>
+Implementation of the following functions:
+* GetTypeId
+* InitializeParams
+* DoEnqueue
+* DropEarly
+
+</pre>
