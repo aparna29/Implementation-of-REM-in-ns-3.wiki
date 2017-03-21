@@ -30,3 +30,12 @@ Implementation of the following functions:
 * DropEarly
 
 </pre>
+
+### Todo List
+<pre>
+To Review:
+* GetTypeId, InitializeParams, DoEnqueue and DropEarly functions in rem-queue-disc.cc
+Work to be done:
+* Implementation of RunUpdateRule function
+* Implementation of CheckConfig function
+</pre>
