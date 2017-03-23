@@ -28,6 +28,7 @@ Implementation of the following functions:
 * InitializeParams
 * DoEnqueue
 * DropEarly
+* RunUpdateRule
 
 </pre>
 
