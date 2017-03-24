@@ -29,6 +29,7 @@ Implementation of the following functions:
 * DoEnqueue
 * DropEarly
 * RunUpdateRule
+* CheckConfig
 
 </pre>
 
@@ -37,5 +38,5 @@ Implementation of the following functions:
 To Review:
 * GetTypeId, InitializeParams, DoEnqueue, DropEarly and RunUpdateRule functions in rem-queue-disc.cc
 Work to be done:
-* Implementation of CheckConfig function
+* Run test cases
 </pre>
