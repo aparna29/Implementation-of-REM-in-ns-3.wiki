@@ -42,6 +42,7 @@ Implementation of the following functions:
 ### Week 6 : Test Suite for REM
 <pre>
 * Created a test suite for REM and debugging.
+* Added a documentation file for REM.
 * Code clean up.
 </pre>
 
