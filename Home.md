@@ -33,10 +33,22 @@ Implementation of the following functions:
 
 </pre>
 
+### Week 5 : Changes in cc file, example
+<pre>
+* Implementation of all the methods.
+* Added an example file for REM.
+</pre>
+
+### Week 6 : Test Suite for REM
+<pre>
+* Created a test suite for REM and debugging.
+* Code clean up.
+</pre>
+
 ### Todo List
 <pre>
 To Review:
 * GetTypeId, InitializeParams, DoEnqueue, DropEarly and RunUpdateRule functions in rem-queue-disc.cc
-Work to be done:
-* Run test cases
+* rem-example.cc
+* rem-queue-disc-test-suite.cc
 </pre>
