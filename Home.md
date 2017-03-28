@@ -41,3 +41,17 @@ To Review:
 - GetTypeId, InitializeParams, DoEnqueue, DropEarly and RunUpdateRule functions in rem-queue-disc.cc
 - rem-example.cc
 - rem-queue-disc-test-suite.cc
+
+## Summary
+Successfully completed the implementation of REM in ns-3
+
+### List of files modified:
+- `src/traffic-control/examples/wscript`
+- `src/traffic-control/wscript`
+
+### List of files newly added:
+- `src/traffic-control/model/rem-queue-disc.cc`
+- `src/traffic-control/model/rem-queue-disc.h`
+- `src/traffic-control/examples/rem-example.cc`
+- `src/traffic-control/test/rem-queue-disc-test-suite.cc`
+- `src/traffic-control/doc/rem.rst`
