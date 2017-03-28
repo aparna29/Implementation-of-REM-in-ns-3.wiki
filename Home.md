@@ -35,13 +35,6 @@ Implementation of the following functions:
 - Added a documentation file for REM.
 - Code clean up.
 
-### Todo List
-
-To Review:
-- GetTypeId, InitializeParams, DoEnqueue, DropEarly and RunUpdateRule functions in rem-queue-disc.cc
-- rem-example.cc
-- rem-queue-disc-test-suite.cc
-
 ## Summary
 Successfully completed the implementation of REM in ns-3
 
